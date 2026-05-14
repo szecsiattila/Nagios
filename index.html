@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nagios Kvíz</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    background:#0f172a;
+    color:white;
+    margin:0;
+    padding:20px;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+    background:#1e293b;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 0 20px rgba(0,0,0,0.4);
+}
+
+h1{
+    text-align:center;
+    color:#38bdf8;
+}
+
+.question{
+    background:#334155;
+    padding:18px;
+    margin-bottom:25px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.question h3{
+    margin-top:0;
+}
+
+button{
+    background:#38bdf8;
+    border:none;
+    padding:14px 24px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:bold;
+}
+
+button:hover{
+    background:#0ea5e9;
+}
+
+.result{
+    margin-top:25px;
+    text-align:center;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.correct{
+    color:#22c55e;
+}
+
+.wrong{
+    color:#ef4444;
+}
+
+.feedback{
+    margin-top:10px;
+    font-weight:bold;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Nagios Monitoring Kvíz</h1>
+
+<form id="quizForm">
+
+<div class="question">
+<h3>1. Mi a Nagios egyik fő feladata?</h3>
+
+<label><input type="radio" name="q1" value="a">
+Hálózatok és rendszerek monitorozása</label><br>
+
+<label><input type="radio" name="q1" value="b">
+Virtuális gépek automatikus migrálása</label><br>
+
+<label><input type="radio" name="q1" value="c">
+DHCP címkiosztás kezelése</label>
+</div>
+
+<div class="question">
+<h3>2. Mi a Nagios Core szerepe?</h3>
+
+<label><input type="radio" name="q2" value="a">
+A monitoring folyamatok központi kezelése</label><br>
+
+<label><input type="radio" name="q2" value="b">
+Grafikus kártya vezérlése</label><br>
+
+<label><input type="radio" name="q2" value="c">
+RAID tömbök létrehozása</label>
+</div>
+
+<div class="question">
+<h3>3. Mire szolgálnak a pluginok a Nagiosban?</h3>
+
+<label><input type="radio" name="q3" value="a">
+Ellenőrzések végrehajtására</label><br>
+
+<label><input type="radio" name="q3" value="b">
+Operációs rendszer frissítésére</label><br>
+
+<label><input type="radio" name="q3" value="c">
+Virtuális hálózatok létrehozására</label>
+</div>
+
+<div class="question">
+<h3>4. Mit ellenőriz a check_http plugin?</h3>
+
+<label><input type="radio" name="q4" value="a">
+Webszolgáltatás működését</label><br>
+
+<label><input type="radio" name="q4" value="b">
+DNS zónafájlokat</label><br>
+
+<label><input type="radio" name="q4" value="c">
+CPU hőmérsékletet</label>
+</div>
+
+<div class="question">
+<h3>5. Mit jelent a Host a Nagiosban?</h3>
+
+<label><input type="radio" name="q5" value="a">
+A figyelt eszközt</label><br>
+
+<label><input type="radio" name="q5" value="b">
+A monitoring szervert</label><br>
+
+<label><input type="radio" name="q5" value="c">
+A webes felületet</label>
+</div>
+
+<div class="question">
+<h3>6. Mit jelent a Service a Nagiosban?</h3>
+
+<label><input type="radio" name="q6" value="a">
+Egy adott szolgáltatás vagy mérés</label><br>
+
+<label><input type="radio" name="q6" value="b">
+A switch operációs rendszere</label><br>
+
+<label><input type="radio" name="q6" value="c">
+A backup szerver</label>
+</div>
+
+<div class="question">
+<h3>7. Mit jelent az OK állapot?</h3>
+
+<label><input type="radio" name="q7" value="a">
+Minden rendben működik</label><br>
+
+<label><input type="radio" name="q7" value="b">
+A szolgáltatás újraindult</label><br>
+
+<label><input type="radio" name="q7" value="c">
+A rendszer leállt</label>
+</div>
+
+<div class="question">
+<h3>8. Mit jelent a CRITICAL állapot?</h3>
+
+<label><input type="radio" name="q8" value="a">
+Súlyos probléma van</label><br>
+
+<label><input type="radio" name="q8" value="b">
+A rendszer karbantartási módban van</label><br>
+
+<label><input type="radio" name="q8" value="c">
+A monitoring szünetel</label>
+</div>
+
+<div class="question">
+<h3>9. Mire használható az NRPE?</h3>
+
+<label><input type="radio" name="q9" value="a">
+Távoli Linux ellenőrzésekhez</label><br>
+
+<label><input type="radio" name="q9" value="b">
+Windows licenc aktiválásra</label><br>
+
+<label><input type="radio" name="q9" value="c">
+VLAN kezelésre</label>
+</div>
+
+<div class="question">
+<h3>10. Mire használható az NSClient++?</h3>
+
+<label><input type="radio" name="q10" value="a">
+Windows rendszerek monitorozására</label><br>
+
+<label><input type="radio" name="q10" value="b">
+Linux kernel frissítésre</label><br>
+
+<label><input type="radio" name="q10" value="c">
+Hálózati címfordításra</label>
+</div>
+
+<div class="question">
+<h3>11. Mire használható az SNMP a Nagiosban?</h3>
+
+<label><input type="radio" name="q11" value="a">
+Hálózati eszközök adatainak lekérdezésére</label><br>
+
+<label><input type="radio" name="q11" value="b">
+Virtuális gépek klónozására</label><br>
+
+<label><input type="radio" name="q11" value="c">
+RAID konfigurációk kezelésére</label>
+</div>
+
+<div class="question">
+<h3>12. Mi a dashboard szerepe?</h3>
+
+<label><input type="radio" name="q12" value="a">
+Állapotok és grafikonok megjelenítése</label><br>
+
+<label><input type="radio" name="q12" value="b">
+Operációs rendszerek telepítése</label><br>
+
+<label><input type="radio" name="q12" value="c">
+Mentések automatikus törlése</label>
+</div>
+
+<div class="question">
+<h3>13. Mi a Nagios egyik előnye?</h3>
+
+<label><input type="radio" name="q13" value="a">
+Sok plugin és jó skálázhatóság</label><br>
+
+<label><input type="radio" name="q13" value="b">
+Kizárólag Windows rendszereken működik</label><br>
+
+<label><input type="radio" name="q13" value="c">
+Nincs szükség konfigurációra</label>
+</div>
+
+<div class="question">
+<h3>14. Mi a Nagios egyik hátránya?</h3>
+
+<label><input type="radio" name="q14" value="a">
+Bonyolultabb konfiguráció</label><br>
+
+<label><input type="radio" name="q14" value="b">
+Nem képes riasztásokat küldeni</label><br>
+
+<label><input type="radio" name="q14" value="c">
+Nem támogat pluginokat</label>
+</div>
+
+<div class="question">
+<h3>15. Mi az aktív monitoring?</h3>
+
+<label><input type="radio" name="q15" value="a">
+A monitoring rendszer maga kérdezi le az eszközt</label><br>
+
+<label><input type="radio" name="q15" value="b">
+Az eszköz csak időnként küld adatot</label><br>
+
+<label><input type="radio" name="q15" value="c">
+A monitoring kizárólag manuálisan történik</label>
+</div>
+
+<div class="question">
+<h3>16. Mi a passzív monitoring?</h3>
+
+<label><input type="radio" name="q16" value="a">
+Az eszköz maga küld állapotinformációt</label><br>
+
+<label><input type="radio" name="q16" value="b">
+A monitoring szerver újraindítja az eszközt</label><br>
+
+<label><input type="radio" name="q16" value="c">
+A rendszer csak SNMP-t használ</label>
+</div>
+
+<div class="question">
+<h3>17. Mire használható az Event Handler?</h3>
+
+<label><input type="radio" name="q17" value="a">
+Automatikus műveletek végrehajtására hiba esetén</label><br>
+
+<label><input type="radio" name="q17" value="b">
+Felhasználói jelszavak kezelésére</label><br>
+
+<label><input type="radio" name="q17" value="c">
+VLAN trunk kapcsolatok létrehozására</label>
+</div>
+
+<div class="question">
+<h3>18. Miért ajánlott az SNMPv3 használata?</h3>
+
+<label><input type="radio" name="q18" value="a">
+Biztonságosabb hitelesítést és titkosítást biztosít</label><br>
+
+<label><input type="radio" name="q18" value="b">
+Nagyobb háttértárat biztosít</label><br>
+
+<label><input type="radio" name="q18" value="c">
+Automatikusan javítja a hibás szolgáltatásokat</label>
+</div>
+
+<button type="button" onclick="checkQuiz()">Kvíz kiértékelése</button>
+
+<div class="result" id="result"></div>
+
+</form>
+
+</div>
+
+<script>
+
+function checkQuiz(){
+
+const answers = {
+
+q1:{correct:"a",text:"Hálózatok és rendszerek monitorozása"},
+q2:{correct:"a",text:"A monitoring folyamatok központi kezelése"},
+q3:{correct:"a",text:"Ellenőrzések végrehajtására"},
+q4:{correct:"a",text:"Webszolgáltatás működését"},
+q5:{correct:"a",text:"A figyelt eszközt"},
+q6:{correct:"a",text:"Egy adott szolgáltatás vagy mérés"},
+q7:{correct:"a",text:"Minden rendben működik"},
+q8:{correct:"a",text:"Súlyos probléma van"},
+q9:{correct:"a",text:"Távoli Linux ellenőrzésekhez"},
+q10:{correct:"a",text:"Windows rendszerek monitorozására"},
+q11:{correct:"a",text:"Hálózati eszközök adatainak lekérdezésére"},
+q12:{correct:"a",text:"Állapotok és grafikonok megjelenítése"},
+q13:{correct:"a",text:"Sok plugin és jó skálázhatóság"},
+q14:{correct:"a",text:"Bonyolultabb konfiguráció"},
+q15:{correct:"a",text:"A monitoring rendszer maga kérdezi le az eszközt"},
+q16:{correct:"a",text:"Az eszköz maga küld állapotinformációt"},
+q17:{correct:"a",text:"Automatikus műveletek végrehajtására hiba esetén"},
+q18:{correct:"a",text:"Biztonságosabb hitelesítést és titkosítást biztosít"}
+
+};
+
+let score = 0;
+
+document.querySelectorAll(".feedback").forEach(el => el.remove());
+
+document.querySelectorAll(".question").forEach(q => {
+q.style.border = "none";
+});
+
+for(let q in answers){
+
+let selected = document.querySelector(`input[name="${q}"]:checked`);
+let firstInput = document.querySelector(`input[name="${q}"]`);
+
+if(!firstInput) continue;
+
+let questionDiv = firstInput.closest(".question");
+
+if(selected && selected.value === answers[q].correct){
+
+score++;
+
+questionDiv.style.border = "3px solid #22c55e";
+
+let feedback = document.createElement("div");
+feedback.className = "feedback";
+feedback.style.color = "#22c55e";
+feedback.innerHTML = "✔ Helyes válasz!";
+questionDiv.appendChild(feedback);
+
+}else{
+
+questionDiv.style.border = "3px solid #ef4444";
+
+let feedback = document.createElement("div");
+feedback.className = "feedback";
+feedback.style.color = "#ef4444";
+feedback.innerHTML = `✖ Helyes válasz: <b>${answers[q].text}</b>`;
+questionDiv.appendChild(feedback);
+
+}
+
+}
+
+const result = document.getElementById("result");
+
+result.innerHTML = `Eredmény: ${score} / 18`;
+
+if(score >= 15){
+
+result.className = "result correct";
+result.innerHTML += "<br>Kiváló! A Nagios még a felhasználók előtt észrevette a hibát.";
+
+}else if(score >= 9){
+
+result.className = "result";
+result.innerHTML += "<br>Nem rossz. A monitoring szerver még nem küldött pánikriasztást.";
+
+}else{
+
+result.className = "result wrong";
+result.innerHTML += "<br>A dashboard vörösen villog, és már jönnek a CAPS LOCK-os hibajegyek.";
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
